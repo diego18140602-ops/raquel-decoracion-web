@@ -1,7 +1,7 @@
-# Proyecto: sitio web de Raquel Gutiérrez
+# Proyecto: Raquel Decoración — sitio web
 
 Marca **Raquel Gutiérrez** · Proyectos · Construcción · Decoración · Más de 35 años · Los Cabos, BCS.
-(Antes se llamó Luz y Aroma y luego Lucía & María; todo trabajo nuevo usa la identidad de Raquel Gutiérrez.)
+Historia de nombres: la marca se llamó Luz y Aroma, luego Lucía & María, y hoy usa la identidad de Raquel Gutiérrez; el repo se llamó `-luz-y-aroma-web` antes de pasar a `raquel-decoracion-web`.
 
 Sitio oficial: **https://raqueldecoracion.com** (canónico, sin www; www.raqueldecoracion.com también responde).
 
@@ -21,12 +21,12 @@ Sitio oficial: **https://raqueldecoracion.com** (canónico, sin www; www.raqueld
 - `Dockerfile` — nginx sirve la carpeta tal cual. `.dockerignore` define qué no se sube al servidor.
 
 ## Publicación
-Repo GitHub `diego18140602-ops/-luz-y-aroma-web` (rama main) → EasyPanel en VPS Hostinger (proyecto `daizen-web`, servicio `web`, puerto 80) → https://raqueldecoracion.com.
+Repo GitHub `diego18140602-ops/raquel-decoracion-web` (rama main) → EasyPanel en VPS Hostinger (proyecto `daizen-web`, servicio `web`, puerto 80) → https://raqueldecoracion.com.
 Flujo: editar aquí → Commit + Push en GitHub Desktop → en EasyPanel, servicio `web` → Implementar (si el webhook no lo hace solo).
 DNS y HTTPS ya están configurados en EasyPanel; no se tocan desde el repo.
+GitHub Pages está desactivado: el sitio se publica solo desde EasyPanel.
 
 ## Pendientes
 - [ ] Contenido real: testimonios y cifras (hoy dicen "Pendiente" en la portada).
 - [ ] Fotos pendientes: `img/lucia-raquel.jpg` (foto de Raquel), fotos "antes" de los departamentos (`img/depaN-*-antes.jpg`, opcionales), `img/hero-velas.mp4` (opcional).
 - [ ] Fotos reales de las piezas navideñas (hoy son imágenes de referencia).
-- [ ] Renombrar repo y carpeta a `raquel-gutierrez-web` (requiere "Locate…" en GitHub Desktop y actualizar la fuente en EasyPanel).
